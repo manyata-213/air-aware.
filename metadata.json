@@ -1,0 +1,6 @@
+{
+  "name": "AirAware",
+  "description": "Hyperlocal IoT & Community Environmental Monitoring Platform with real-time WebSocket telemetry, HMAC-SHA256 ingestion security, 7-day anomaly analytics, formal PDF reporting, and Citizen Science open data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
